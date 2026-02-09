@@ -1,0 +1,10 @@
+09/02/2026 08:54:35	This log contains information about the import schema operation into project 'CICD_DB' on computer '001ITDL152' by user '756742004'.
+09/02/2026 08:54:36	Deserializing model
+09/02/2026 08:54:36	Resolving model
+09/02/2026 08:54:36	Visiting imported model for types
+09/02/2026 08:54:36	Scanning project for duplicate elements
+09/02/2026 08:54:36	Finished duplicate element processing
+09/02/2026 08:54:37	Processing extra files
+09/02/2026 08:54:37	Finished importing Data-tier Application file.
+09/02/2026 08:54:37	A summary of the import was saved to the following location: C:\Users\756742004\source\repos\CICD_repo\CICD_DB\Import Schema Logs\CICD_DB_20260209015435.log
+09/02/2026 08:54:37	Click Finish to continue...

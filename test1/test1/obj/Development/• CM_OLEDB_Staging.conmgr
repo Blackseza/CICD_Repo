@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.metadata_mapping.sa"
+  DTS:DTSID="{2BBBD593-E833-477E-A6CC-95ABC47B0DB1}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;User ID=sa;Initial Catalog=metadata_mapping;Provider=SQLOLEDB.1;Persist Security Info=True;Application Name=SSIS-test1-{2BBBD593-E833-477E-A6CC-95ABC47B0DB1}LocalHost.metadata_mapping.sa;Auto Translate=False;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAgKdoAZ3f4kO82EwDe/aNVAAAAAACAAAAAAAQZgAAAAEAACAAAABh7/cWiCq8fzPm7E2bIbvRAZ7LOusqUbaO4u5wsvFnzgAAAAAOgAAAAAIAACAAAAA0PXqCDOI4FfgKv1pO0+W0JnY/oX8pn3kjhQNBOwIe3YAAAAAS3kScGSJHr5pq/erp6SYJpCBu2twL8q7Epdf9SZRCjLTQDPvLXGnL6KtC5eKhqqGbsbz4xmJA4CEMJ1sxQ7lFxtY62BbbTeLG9LOMbmPV1D6n6ZfR6G3B3wU/0+ivLftiBAcCf0xrHF7O7pUCmY/LXcMGcMUcwe0vdldVi4LZjkAAAAAT3NfTbGHyIQKOBFZN0I+AJfzMDuvKh+l/bm4gpbIi3Y6wMNTrrGebFPhiui4qPKls08/oEWhoEQghZ0UC7ia9</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/26/2025 9:02:33 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="001ITDL152"
+  DTS:CreatorName="BRILIFE\756742004"
+  DTS:DTSID="{1A7EFA79-B907-4B12-ADC6-7D91C055FD67}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1008.3"
+  DTS:LocaleID="14345"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionGUID="{D25B2D5E-3CFC-469D-BF23-C5401970594E}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables />
+</DTS:Executable>

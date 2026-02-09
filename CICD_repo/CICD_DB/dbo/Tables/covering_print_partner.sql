@@ -1,0 +1,25 @@
+﻿CREATE TABLE [dbo].[covering_print_partner] (
+    [member_no]         NVARCHAR (255) NULL,
+    [date_inserted]     NVARCHAR (255) NULL,
+    [policy_url]        NVARCHAR (255) NULL,
+    [path_url]          NVARCHAR (255) NULL,
+    [channel_dist]      NVARCHAR (255) NULL,
+    [unit_desc]         NVARCHAR (255) NULL,
+    [credit_acc_number] FLOAT (53)     NULL,
+    [member_name]       NVARCHAR (255) NULL,
+    [age_y]             NVARCHAR (255) NULL,
+    [age_m]             NVARCHAR (255) NULL,
+    [age_d]             NVARCHAR (255) NULL,
+    [birth_date]        DATETIME       NULL,
+    [sum_insured]       FLOAT (53)     NULL,
+    [sum_insured_desc]  NVARCHAR (255) NULL,
+    [premium]           FLOAT (53)     NULL,
+    [credit_term]       NVARCHAR (255) NULL,
+    [ins_start]         DATETIME       NULL,
+    [ins_end]           DATETIME       NULL,
+    [product_type]      NVARCHAR (255) NULL,
+    [insurance]         NVARCHAR (255) NULL,
+    [manfaat_asuransi]  NVARCHAR (255) NULL,
+    [no_polis_partner]  NVARCHAR (255) NULL
+);
+
